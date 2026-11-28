@@ -21,7 +21,7 @@
                 "open_issues": 527,
                 "owner": "crytic",
                 "repo": "slither",
-                "stars": 6424,
+                "stars": 6423,
                 "topics": [
                   "ethereum",
                   "solidity",
@@ -289,7 +289,7 @@
                 "open_issues": 527,
                 "owner": "crytic",
                 "repo": "slither",
-                "stars": 6424,
+                "stars": 6423,
                 "topics": [
                   "ethereum",
                   "solidity",
@@ -374,8 +374,8 @@
                 "id": 101585932,
                 "language": "Haskell",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-26T21:53:14Z",
-                "open_issues": 103,
+                "last_commit": "2026-11-28T01:58:37Z",
+                "open_issues": 104,
                 "owner": "crytic",
                 "repo": "echidna",
                 "stars": 3203,
@@ -407,7 +407,7 @@
                 "open_issues": 23,
                 "owner": "pashov",
                 "repo": "skills",
-                "stars": 1328,
+                "stars": 1330,
                 "topics": [
                   "agent-skills",
                   "ai-agents",
@@ -443,7 +443,7 @@
                 "open_issues": 6,
                 "owner": "ASCIT31",
                 "repo": "Dark-Moon",
-                "stars": 1318,
+                "stars": 1319,
                 "topics": [
                   "active-directory",
                   "ai-penetration-testing",
@@ -514,7 +514,7 @@
                 "open_issues": 12,
                 "owner": "FuzzingLabs",
                 "repo": "octopus",
-                "stars": 490,
+                "stars": 489,
                 "topics": [
                   "blockchain",
                   "call-flow-analysis",
@@ -769,7 +769,7 @@
                 "id": 1465330769,
                 "language": "Solidity",
                 "license": "MIT",
-                "last_commit": "2026-11-27T01:34:59Z",
+                "last_commit": "2026-11-27T23:55:43Z",
                 "open_issues": 0,
                 "owner": "secrypta",
                 "repo": "wallet-harness",
@@ -964,7 +964,7 @@
                 "id": 1461232306,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-25T04:11:17Z",
+                "last_commit": "2026-11-28T17:53:14Z",
                 "open_issues": 4,
                 "owner": "sonnyman2014",
                 "repo": "solana-rent-rug-shield-mcp",
@@ -1250,7 +1250,7 @@
             "open_issues": 4,
             "owner": "trailofbits",
             "repo": "publications",
-            "stars": 1920,
+            "stars": 1921,
             "topics": [
               "academic-papers",
               "conference-presentations",
@@ -1275,7 +1275,7 @@
             "open_issues": 4,
             "owner": "trailofbits",
             "repo": "publications",
-            "stars": 1920,
+            "stars": 1921,
             "topics": [
               "academic-papers",
               "conference-presentations",
@@ -1321,7 +1321,7 @@
             "open_issues": 4,
             "owner": "trailofbits",
             "repo": "publications",
-            "stars": 1920,
+            "stars": 1921,
             "topics": [
               "academic-papers",
               "conference-presentations",
@@ -1666,7 +1666,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:39:19.432Z",
+    "last_updated": "2026-11-28T18:29:51.743Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Smart Contract Security materials and resources For Researchers",
@@ -1675,7 +1675,7 @@
       "language": null,
       "license": null,
       "last_commit": "2026-11-22T23:21:55Z",
-      "open_issues": 5,
+      "open_issues": 6,
       "owner": "saeidshirazi",
       "repo": "Awesome-Smart-Contract-Security",
       "stars": 914,
