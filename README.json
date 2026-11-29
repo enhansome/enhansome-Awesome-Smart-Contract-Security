@@ -18,10 +18,10 @@
                 "language": "Python",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-11-18T22:54:08Z",
-                "open_issues": 527,
+                "open_issues": 529,
                 "owner": "crytic",
                 "repo": "slither",
-                "stars": 6423,
+                "stars": 6421,
                 "topics": [
                   "ethereum",
                   "solidity",
@@ -162,7 +162,7 @@
                 "open_issues": 261,
                 "owner": "trailofbits",
                 "repo": "manticore",
-                "stars": 3856,
+                "stars": 3855,
                 "topics": [
                   "binary-analysis",
                   "blockchain",
@@ -195,7 +195,7 @@
                 "open_issues": 86,
                 "owner": "runtimeverification",
                 "repo": "evm-semantics",
-                "stars": 595,
+                "stars": 596,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:15:05.692Z"
@@ -286,10 +286,10 @@
                 "language": "Python",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-11-18T22:54:08Z",
-                "open_issues": 527,
+                "open_issues": 529,
                 "owner": "crytic",
                 "repo": "slither",
-                "stars": 6423,
+                "stars": 6421,
                 "topics": [
                   "ethereum",
                   "solidity",
@@ -345,7 +345,7 @@
                 "open_issues": 261,
                 "owner": "trailofbits",
                 "repo": "manticore",
-                "stars": 3856,
+                "stars": 3855,
                 "topics": [
                   "binary-analysis",
                   "blockchain",
@@ -407,7 +407,7 @@
                 "open_issues": 23,
                 "owner": "pashov",
                 "repo": "skills",
-                "stars": 1330,
+                "stars": 1329,
                 "topics": [
                   "agent-skills",
                   "ai-agents",
@@ -443,7 +443,7 @@
                 "open_issues": 6,
                 "owner": "ASCIT31",
                 "repo": "Dark-Moon",
-                "stars": 1319,
+                "stars": 1322,
                 "topics": [
                   "active-directory",
                   "ai-penetration-testing",
@@ -642,7 +642,7 @@
                 "id": 1330695896,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-21T23:43:34Z",
+                "last_commit": "2026-11-28T23:43:31Z",
                 "open_issues": 0,
                 "owner": "holistis",
                 "repo": "al-mizaan-judge",
@@ -735,7 +735,7 @@
                 "id": 1467312190,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-27T01:32:52Z",
+                "last_commit": "2026-11-29T10:25:00Z",
                 "open_issues": 0,
                 "owner": "secrypta",
                 "repo": "drain-scan",
@@ -1106,7 +1106,7 @@
                 "open_issues": 13,
                 "owner": "crytic",
                 "repo": "rattle",
-                "stars": 367,
+                "stars": 368,
                 "topics": [
                   "ethereum",
                   "evm",
@@ -1666,7 +1666,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T18:29:51.743Z",
+    "last_updated": "2026-11-29T18:52:15.689Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Smart Contract Security materials and resources For Researchers",
@@ -1675,7 +1675,7 @@
       "language": null,
       "license": null,
       "last_commit": "2026-11-22T23:21:55Z",
-      "open_issues": 6,
+      "open_issues": 7,
       "owner": "saeidshirazi",
       "repo": "Awesome-Smart-Contract-Security",
       "stars": 914,
