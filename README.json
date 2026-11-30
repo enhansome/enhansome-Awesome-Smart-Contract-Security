@@ -18,10 +18,10 @@
                 "language": "Python",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-11-18T22:54:08Z",
-                "open_issues": 529,
+                "open_issues": 531,
                 "owner": "crytic",
                 "repo": "slither",
-                "stars": 6421,
+                "stars": 6422,
                 "topics": [
                   "ethereum",
                   "solidity",
@@ -286,10 +286,10 @@
                 "language": "Python",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-11-18T22:54:08Z",
-                "open_issues": 529,
+                "open_issues": 531,
                 "owner": "crytic",
                 "repo": "slither",
-                "stars": 6421,
+                "stars": 6422,
                 "topics": [
                   "ethereum",
                   "solidity",
@@ -315,7 +315,7 @@
                 "open_issues": 132,
                 "owner": "ConsenSysDiligence",
                 "repo": "mythril",
-                "stars": 4282,
+                "stars": 4283,
                 "topics": [
                   "blockchain",
                   "ethereum",
@@ -374,11 +374,11 @@
                 "id": 101585932,
                 "language": "Haskell",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-28T01:58:37Z",
-                "open_issues": 104,
+                "last_commit": "2026-11-29T23:36:52Z",
+                "open_issues": 105,
                 "owner": "crytic",
                 "repo": "echidna",
-                "stars": 3203,
+                "stars": 3204,
                 "topics": [
                   "ethereum",
                   "evm",
@@ -407,7 +407,7 @@
                 "open_issues": 23,
                 "owner": "pashov",
                 "repo": "skills",
-                "stars": 1329,
+                "stars": 1333,
                 "topics": [
                   "agent-skills",
                   "ai-agents",
@@ -443,7 +443,7 @@
                 "open_issues": 6,
                 "owner": "ASCIT31",
                 "repo": "Dark-Moon",
-                "stars": 1322,
+                "stars": 1324,
                 "topics": [
                   "active-directory",
                   "ai-penetration-testing",
@@ -735,7 +735,7 @@
                 "id": 1467312190,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-29T10:25:00Z",
+                "last_commit": "2026-11-30T17:08:29Z",
                 "open_issues": 0,
                 "owner": "secrypta",
                 "repo": "drain-scan",
@@ -790,6 +790,67 @@
                 ]
               },
               "first_seen": "2026-11-23T22:14:32.259Z"
+            },
+            {
+              "node_type": "item",
+              "title": "probix-7702",
+              "description": "Behavior-based Foundry test kit for EIP-7702 delegates: flags a delegate that moves or redirects the account's value, checked silent on a named corpus of real wallet delegates. MIT.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Behavior-based test-kit for EIP-7702 delegations: flags accounts whose delegate exits or redirects their value, verified silent on a named corpus of real wallet implementations (zero false positives).",
+                "homepage": "https://probix.sh",
+                "id": 1473777133,
+                "language": "Solidity",
+                "license": "MIT",
+                "last_commit": "2026-11-30T17:08:49Z",
+                "open_issues": 0,
+                "owner": "secrypta",
+                "repo": "probix-7702",
+                "stars": 0,
+                "topics": [
+                  "account-abstraction",
+                  "eip-7702",
+                  "ethereum",
+                  "foundry",
+                  "security-audit",
+                  "smart-accounts",
+                  "smart-contract-security",
+                  "solidity"
+                ]
+              },
+              "first_seen": "2026-11-30T23:42:26.951Z"
+            },
+            {
+              "node_type": "item",
+              "title": "realism-gate",
+              "description": "Static check of exploit PoC tests (Foundry, Solana Rust, Anchor TypeScript, Move) for setups that make a passing PoC prove less than it claims (privileged pranks, cheatcode-written storage, assertions that cannot fail, unpinned forks), plus a claim table that binds a report to its PoC. Offline. MIT.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Does the proof prove the claim? Static checker for Foundry, Solana and Move PoCs plus the report that cites them: 20 rules, a claim-by-claim table, SARIF, GitHub Action. Offline.",
+                "homepage": "https://github.com/KhomDev/realism-gate#readme",
+                "id": 1440069131,
+                "language": "Rust",
+                "license": "MIT",
+                "last_commit": "2026-11-30T23:03:55Z",
+                "open_issues": 1,
+                "owner": "KhomDev",
+                "repo": "realism-gate",
+                "stars": 0,
+                "topics": [
+                  "bug-bounty",
+                  "foundry",
+                  "proof-of-concept",
+                  "rust",
+                  "sarif",
+                  "smart-contract-security",
+                  "solidity",
+                  "static-analysis",
+                  "web3-security"
+                ]
+              },
+              "first_seen": "2026-11-30T23:42:26.951Z"
             }
           ],
           "description": null,
@@ -1246,11 +1307,11 @@
             "id": 34814001,
             "language": "Python",
             "license": "CC-BY-SA-4.0",
-            "last_commit": "2026-11-25T14:48:09Z",
-            "open_issues": 4,
+            "last_commit": "2026-11-30T22:23:37Z",
+            "open_issues": 7,
             "owner": "trailofbits",
             "repo": "publications",
-            "stars": 1921,
+            "stars": 1922,
             "topics": [
               "academic-papers",
               "conference-presentations",
@@ -1271,11 +1332,11 @@
             "id": 34814001,
             "language": "Python",
             "license": "CC-BY-SA-4.0",
-            "last_commit": "2026-11-25T14:48:09Z",
-            "open_issues": 4,
+            "last_commit": "2026-11-30T22:23:37Z",
+            "open_issues": 7,
             "owner": "trailofbits",
             "repo": "publications",
-            "stars": 1921,
+            "stars": 1922,
             "topics": [
               "academic-papers",
               "conference-presentations",
@@ -1317,11 +1378,11 @@
             "id": 34814001,
             "language": "Python",
             "license": "CC-BY-SA-4.0",
-            "last_commit": "2026-11-25T14:48:09Z",
-            "open_issues": 4,
+            "last_commit": "2026-11-30T22:23:37Z",
+            "open_issues": 7,
             "owner": "trailofbits",
             "repo": "publications",
-            "stars": 1921,
+            "stars": 1922,
             "topics": [
               "academic-papers",
               "conference-presentations",
@@ -1352,7 +1413,7 @@
             "open_issues": 10,
             "owner": "crytic",
             "repo": "not-so-smart-contracts",
-            "stars": 2222,
+            "stars": 2223,
             "topics": [
               "ethereum",
               "solidity",
@@ -1655,6 +1716,100 @@
                 ]
               },
               "first_seen": "2026-11-14T16:43:30.929Z"
+            },
+            {
+              "node_type": "item",
+              "title": "priorart",
+              "description": "Checks an audit or bug-bounty finding against a program's saved prior audits, known issues and scope: has it been found, is it excluded, can it be paid. Quoted evidence with page numbers, no verdict. Offline CLI, MCP server and GitHub Action. MIT.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Before you write the PoC: has this been found, is it excluded, can it be paid? Prior-art dossiers with quoted evidence and page numbers. Never a verdict. Search reads files you already saved; priorart fetch is the one command that uses the network.",
+                "homepage": null,
+                "id": 1413440698,
+                "language": "Rust",
+                "license": "MIT",
+                "last_commit": "2026-11-30T11:33:25Z",
+                "open_issues": 1,
+                "owner": "KhomDev",
+                "repo": "priorart",
+                "stars": 0,
+                "topics": [
+                  "bug-bounty",
+                  "cli",
+                  "prior-art",
+                  "rust",
+                  "security-tools",
+                  "smart-contract-audit",
+                  "smart-contract-security",
+                  "triage",
+                  "web3-security"
+                ]
+              },
+              "first_seen": "2026-11-30T23:42:26.951Z"
+            },
+            {
+              "node_type": "item",
+              "title": "ChainGuard MCP",
+              "description": "Open-source Solidity & MCP static security gate (SARIF 2.1.0 GitHub Action), live EIP-7702 delegation hijack detector, Solana Token-2022 PermanentDelegate auditor, and DeFi frontend guard.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "15-tool Web3 Security, GitHub Action CI Gate, DeFi Yield, ERC-20 Allowance Revoker, Vault Recovery & Non-Custodial USDT/USDC/ETH/SOL/BTC MCP Server for Claude, Cursor & Windsurf.",
+                "homepage": "https://chainguard-studio-production.up.railway.app/mcp",
+                "id": 1469800768,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-11-27T11:21:41Z",
+                "open_issues": 0,
+                "owner": "EzequielLech",
+                "repo": "chainguard-mcp",
+                "stars": 0,
+                "topics": [
+                  "ai-agents",
+                  "arbitrum",
+                  "base",
+                  "claude-code-mod",
+                  "claude-desktop",
+                  "cursor",
+                  "defi",
+                  "eip-7702",
+                  "ethereum",
+                  "github-action",
+                  "mcp",
+                  "mcp-server",
+                  "model-context-protocol",
+                  "polygon",
+                  "sarif",
+                  "smart-contract-audit",
+                  "solana",
+                  "usdc",
+                  "web3-security",
+                  "x402"
+                ]
+              },
+              "first_seen": "2026-11-30T23:42:26.951Z"
+            },
+            {
+              "node_type": "item",
+              "title": "VibeShield Solana",
+              "description": "Zero-dependency MIT CLI and browser scanner (https://zcoldwater.github.io/vibeshield-solana/) that queries live Solana mainnet RPC to audit SPL Token-2022 extensions (, , ), upgrade authority, Blinks CORS, and x402 Solana Pay USDC ATA readiness.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Zero-dependency Solana Mainnet pre-launch security scanner for SPL Token-2022 extensions, BPF Upgradeable Program authorities, Solana Actions/Blinks, and x402 Solana Pay treasuries",
+                "homepage": "https://zcoldwater.github.io/vibeshield-solana/",
+                "id": 1470379937,
+                "language": "JavaScript",
+                "license": "MIT",
+                "last_commit": "2026-11-24T16:29:07Z",
+                "open_issues": 0,
+                "owner": "zColdWater",
+                "repo": "vibeshield-solana",
+                "stars": 0,
+                "topics": []
+              },
+              "first_seen": "2026-11-30T23:42:26.951Z"
             }
           ],
           "description": null,
@@ -1666,7 +1821,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T18:52:15.689Z",
+    "last_updated": "2026-11-30T23:42:26.951Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Smart Contract Security materials and resources For Researchers",
@@ -1674,11 +1829,11 @@
       "id": 488823706,
       "language": null,
       "license": null,
-      "last_commit": "2026-11-22T23:21:55Z",
-      "open_issues": 7,
+      "last_commit": "2026-11-29T21:32:11Z",
+      "open_issues": 2,
       "owner": "saeidshirazi",
       "repo": "Awesome-Smart-Contract-Security",
-      "stars": 914,
+      "stars": 916,
       "topics": [
         "awesome-list",
         "blockchain-security",
@@ -1689,7 +1844,7 @@
         "solidity"
       ]
     },
-    "original_repository_sha": "614d919498dcb8554908ba119500fdf32169c425",
+    "original_repository_sha": "53373d2005c09168ec0ae362601cf01ece7b6666",
     "enhanced_repository": "enhansome/enhansome-Awesome-Smart-Contract-Security",
     "enhanced_repository_description": null,
     "title": "Awesome-Smart-Contract-Security with stars"

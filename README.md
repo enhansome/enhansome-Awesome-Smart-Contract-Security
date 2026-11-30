@@ -103,6 +103,7 @@
 
 ### Security Journal list
 
+* [Insomnia Security MCP (CQR Cybersecurity LLC)](https://github.com/CQR-Cybersecurity-LLC/insomnia-mcp) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-28 - 159 native cybersecurity, multi-language SAST/taint, live secret validation, SCA/SBOM, Web DAST, OSINT, 21,100+ 1-Day CVE verification, 29-protocol enumeration & Outbound Internal Network Tunnel v4.0 MCP tools (`https://mcp.insom.ai/mcp`, 50 free credits).
 * IEEE Transactions on Information Forensics and Security [\[web\]](http://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10206)
 * Computer & Security[\[web\]](http://www.elsevier.com/wps/find/journaldescription.cws_home/405877/description#description)
 * IET Information Security[\[web\]](http://www.ietdl.org/IET-IFS)
@@ -128,7 +129,7 @@
 
 ### Visualization
 
-* [Slither](https://github.com/trailofbits/slither) ⭐ 6,421 | 🐛 529 | 🌐 Python | 📅 2026-11-18 - Slither can map method visibility and modifiers, state variables that are read and written, calls, and can print the inheritance graph of a smart contract
+* [Slither](https://github.com/trailofbits/slither) ⭐ 6,422 | 🐛 531 | 🌐 Python | 📅 2026-11-18 - Slither can map method visibility and modifiers, state variables that are read and written, calls, and can print the inheritance graph of a smart contract
 * [Surya](https://github.com/ConsenSys/surya) ⭐ 1,172 | 🐛 8 | 🌐 JavaScript | 📅 2025-06-26 - Generates various visual outputs of function call graphs
 * [Solgraph](https://github.com/raineorshine/solgraph) ⭐ 1,026 | 🐛 5 | 🌐 JavaScript | 📅 2022-12-04 - Generates DOT graphs with function control flow of a solidity contract
 * [ethereum-graph-debugger](https://github.com/fergarrui/ethereum-graph-debugger) ⭐ 348 | 🐛 21 | 🌐 TypeScript | 📅 2023-03-03 - A graphical EVM debugger. Displays the entire program control flow graph.
@@ -148,12 +149,12 @@
 
 ### BugHunting
 
-* [Slither](https://github.com/trailofbits/slither) ⭐ 6,421 | 🐛 529 | 🌐 Python | 📅 2026-11-18 - Static analysis framework, written in Python, with detectors for many common Solidity issues
-* [Mythril OSS](https://github.com/ConsenSys/mythril/) ⭐ 4,282 | 🐛 132 | 🌐 Python | 📅 2026-04-27 - Open-source security analysis tool for Ethereum smart contracts built around detector modules
+* [Slither](https://github.com/trailofbits/slither) ⭐ 6,422 | 🐛 531 | 🌐 Python | 📅 2026-11-18 - Static analysis framework, written in Python, with detectors for many common Solidity issues
+* [Mythril OSS](https://github.com/ConsenSys/mythril/) ⭐ 4,283 | 🐛 132 | 🌐 Python | 📅 2026-04-27 - Open-source security analysis tool for Ethereum smart contracts built around detector modules
 * [Manticore](https://github.com/trailofbits/manticore) ⚠️ Archived - Symbolic execution tool for Ethereum smart contracts that includes detectors for common security flaws
-* [Echidna](https://github.com/trailofbits/echidna) ⭐ 3,203 | 🐛 104 | 🌐 Haskell | 📅 2026-11-28 - Fuzzer for Ethereum smart contracts. Uses property testing to generate malicious inputs that break smart contracts.
-* [Pashov Audit Group Skills](https://github.com/pashov/skills) ⭐ 1,329 | 🐛 23 | 🌐 JavaScript | 📅 2026-10-21 - Open-source agent skills for Solidity security: AI audit, pre-audit x-ray threat model, and Echidna/Medusa fuzz suite generation. MIT.
-* [Darkmoon](https://github.com/ASCIT31/Dark-Moon) ⭐ 1,322 | 🐛 6 | 🌐 Python | 📅 2026-11-22 - Open source (GPL-3.0) autonomous AI penetration testing platform covering web, API, Active Directory and Kubernetes, with proof of exploitation.
+* [Echidna](https://github.com/trailofbits/echidna) ⭐ 3,204 | 🐛 105 | 🌐 Haskell | 📅 2026-11-29 - Fuzzer for Ethereum smart contracts. Uses property testing to generate malicious inputs that break smart contracts.
+* [Pashov Audit Group Skills](https://github.com/pashov/skills) ⭐ 1,333 | 🐛 23 | 🌐 JavaScript | 📅 2026-10-21 - Open-source agent skills for Solidity security: AI audit, pre-audit x-ray threat model, and Echidna/Medusa fuzz suite generation. MIT.
+* [Darkmoon](https://github.com/ASCIT31/Dark-Moon) ⭐ 1,324 | 🐛 6 | 🌐 Python | 📅 2026-11-22 - Open source (GPL-3.0) autonomous AI penetration testing platform covering web, API, Active Directory and Kubernetes, with proof of exploitation.
 * [Securify v2.0](https://github.com/eth-sri/securify2) ⭐ 635 | 🐛 36 | 🌐 Solidity | 📅 2025-05-25 - Static analysis tool from ChainSecurity
 * [Octopus](https://github.com/pventuzelo/octopus) ⚠️ Archived - : Blockchain Smart Contracts (BTC/ETH/NEO/EOS)
 * [Web3 Decoder](https://github.com/nccgroup/web3-decoder) ⭐ 117 | 🐛 0 | 🌐 Java | 📅 2026-06-02 - Web3 Decoder is a Burp Suite Extension that helps to analyze what is going on with the operations involving smart contracts of the web3
@@ -162,8 +163,10 @@
 * [Al-Mizaan Judge](https://github.com/holistis/al-mizaan-judge) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 - CLI that runs a bug bounty finding through an adversarial debate (Defender/Attacker/Judge) before you spend a Sherlock/Immunefi/Cantina submission on it
 * [Tanod Slither detectors](https://github.com/tanod-labs/slither-detectors) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-11-03 - Slither plugin with nine detectors for recurring DeFi bug classes (unchecked ERC-20 calls, AMM spot prices, zero slippage, swap deadlines, ERC-4626 inflation, ecrecover, signature replay, stale Chainlink prices), with vulnerable/fixed test fixtures and a [GitHub Action](https://github.com/tanod-labs/pactlint-action) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-11-03. MIT.
 * [EVM Smart Audit](https://github.com/evmsmart/solidity-detectors) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-09-06 - Twenty AST-based detectors for Solidity mapped to SWC and the OWASP Smart Contract Top 10; reports the checks that passed as well as the ones that fired. MIT.
-* [drain-scan](https://github.com/secrypta/drain-scan) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-11-29 - Static linter for drain surfaces in smart wallets, ERC-4337 accounts and EIP-7702 delegates; precision-first, public benchmark. MIT.
+* [drain-scan](https://github.com/secrypta/drain-scan) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-11-30 - Static linter for drain surfaces in smart wallets, ERC-4337 accounts and EIP-7702 delegates; precision-first, public benchmark. MIT.
 * [wallet-harness](https://github.com/secrypta/wallet-harness) ⭐ 0 | 🐛 0 | 🌐 Solidity | 📅 2026-11-27 - Corpus of wallet-drain attack vectors as executable Foundry reproductions, for scoring detectors and wallets against labeled cases. MIT.
+* [probix-7702](https://github.com/secrypta/probix-7702) ⭐ 0 | 🐛 0 | 🌐 Solidity | 📅 2026-11-30 - Behavior-based Foundry test kit for EIP-7702 delegates: flags a delegate that moves or redirects the account's value, checked silent on a named corpus of real wallet delegates. MIT.
+* [realism-gate](https://github.com/KhomDev/realism-gate) ⭐ 0 | 🐛 1 | 🌐 Rust | 📅 2026-11-30 - Static check of exploit PoC tests (Foundry, Solana Rust, Anchor TypeScript, Move) for setups that make a passing PoC prove less than it claims (privileged pranks, cheatcode-written storage, assertions that cannot fail, unpinned forks), plus a claim table that binds a report to its PoC. Offline. MIT.
 
 ### Runtime Monitoring & Scam Detection
 
@@ -224,11 +227,11 @@ These tools complement static analysis by watching contracts post-deployment for
 | [6th Workshop on Trusted Smart Contracts](https://fc22.ifca.ai/wtsc/)                                                                                                                                                                            | WTSC 2022      | 2022 |
 | [Smart Contract Security: a Practitioners’ Perspective](https://conf.researchr.org/details/icse-2021/icse-2021-papers/12/Smart-Contract-Security-a-Practitioners-Perspective)                                                                    | ICSE 2021      | 2021 |
 | [Predicting Random Numbers in Ethereum Smart Contracts](https://schd.ws/hosted_files/appseccalifornia2018/00/AppSecCali%202018%20-%20Predicting%20Random%20Numbers%20in%20Ethereum%20Smart%20Contracts.pdf)                                      | OWASP AppSec   | 2018 |
-| [Blockchain Autopsies - Analyzing Smart Contract Deaths](https://github.com/trailofbits/publications/tree/master/presentations/Blockchain%20Autopsies%20-%20Analyzing%20Smart%20Contract%20Deaths) ⭐ 1,921 \| 🐛 4 \| 🌐 Python \| 📅 2026-11-25 | Blackhat USA   | 2018 |
+| [Blockchain Autopsies - Analyzing Smart Contract Deaths](https://github.com/trailofbits/publications/tree/master/presentations/Blockchain%20Autopsies%20-%20Analyzing%20Smart%20Contract%20Deaths) ⭐ 1,922 \| 🐛 7 \| 🌐 Python \| 📅 2026-11-30 | Blackhat USA   | 2018 |
 | [Rattle - an EVM binary analysis framework](https://www.trailofbits.com/presentations/rattle/)                                                                                                                                                   | reCON          | 2018 |
-| [Blackhat Ethereum](https://github.com/trailofbits/publications/blob/master/presentations/Blackhat%20Ethereum) ⭐ 1,921 \| 🐛 4 \| 🌐 Python \| 📅 2026-11-25                                                                                     | CanSecWest     | 2018 |
+| [Blackhat Ethereum](https://github.com/trailofbits/publications/blob/master/presentations/Blackhat%20Ethereum) ⭐ 1,922 \| 🐛 7 \| 🌐 Python \| 📅 2026-11-30                                                                                     | CanSecWest     | 2018 |
 | [Smashing Ethereum Smart Contracts for Fun and Profit](https://github.com/b-mueller/smashing-smart-contracts) ⚠️ Archived                                                                                                                        | HITB Amsterdam | 2018 |
-| [Automatic Bug Finding for the Blockchain](https://github.com/trailofbits/publications/blob/master/presentations/Automatic%20bugfinding%20for%20the%20blockchain) ⭐ 1,921 \| 🐛 4 \| 🌐 Python \| 📅 2026-11-25                                  | EkoParty       | 2017 |
+| [Automatic Bug Finding for the Blockchain](https://github.com/trailofbits/publications/blob/master/presentations/Automatic%20bugfinding%20for%20the%20blockchain) ⭐ 1,922 \| 🐛 7 \| 🌐 Python \| 📅 2026-11-30                                  | EkoParty       | 2017 |
 
 # Misc
 
@@ -309,6 +312,9 @@ These tools complement static analysis by watching contracts post-deployment for
 
 * [Motech Audit Security Skills](https://github.com/MotechAudit/motech-audit-security-skills) ⭐ 3 | 🐛 2 | 🌐 Solidity | 📅 2026-11-26 - Open-source agent-readable Solidity security review guidance with reproducible Foundry tests covering reentrancy and access control. Includes vulnerable and mitigated examples. MIT licensed.
 * [token-launch-scan](https://github.com/invisiblemonsters/token-launch-scan) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-10-05 - Multi-chain launch-safety scanner: mint/freeze authority, honeypot behavior, LP lock, holder concentration (EVM + Solana + BSC).
+* [priorart](https://github.com/KhomDev/priorart) ⭐ 0 | 🐛 1 | 🌐 Rust | 📅 2026-11-30 - Checks an audit or bug-bounty finding against a program's saved prior audits, known issues and scope: has it been found, is it excluded, can it be paid. Quoted evidence with page numbers, no verdict. Offline CLI, MCP server and GitHub Action. MIT.
+* [ChainGuard MCP](https://github.com/EzequielLech/chainguard-mcp) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-11-27 - Open-source Solidity & MCP static security gate (SARIF 2.1.0 GitHub Action), live EIP-7702 delegation hijack detector, Solana Token-2022 PermanentDelegate auditor, and DeFi frontend guard.
+* [VibeShield Solana](https://github.com/zColdWater/vibeshield-solana) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-24 - Zero-dependency MIT CLI and browser scanner (<https://zcoldwater.github.io/vibeshield-solana/>) that queries live Solana mainnet RPC to audit SPL Token-2022 extensions (`PermanentDelegate`, `TransferHook`, `TransferFeeConfig`), `BPFLoaderUpgradeab1e` upgrade authority, `actions.json` Blinks CORS, and x402 Solana Pay USDC ATA readiness.
 * [MetaVision CVE Oracle](https://metavision.click/cve) - Web3 vulnerability scanner. 355k+ CVEs from NVD, specialized in Ethereum/Solidity/DeFi. Wallet fraud + rug pull detection (ChainAware). API: POST /cve {"keyword": "solidity"}
 * [Kerne Verify Anything](https://kerne.fi/verify-anything) - Free, open, no-login client-side tool to verify any stablecoin's on-chain reserves, signed reserve attestations, and ERC-4626 vault accounting in the browser.
 * [Bounty Radar](https://agent.zbang.net/radar/) - Free live dashboard of Immunefi bug bounty programs, filterable by no-KYC payout and Safe Harbor status, cross-checked against GitHub code liveness for in-scope repos.
@@ -316,4 +322,4 @@ These tools complement static analysis by watching contracts post-deployment for
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
